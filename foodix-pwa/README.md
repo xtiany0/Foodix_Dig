@@ -125,7 +125,7 @@ Tout ce qui reste **à confirmer avec Foodix** est regroupé dans ce fichier :
 | `openingHours` | Lundi–jeudi 10h–23h, vendredi–dimanche 10h–minuit (`null` : horaires inconnus, l'app est toujours « Ouvert ») |
 | `openingHoursText` | Texte des horaires, affiché dans le bandeau « Foodix est fermé » |
 | `location` | `[EMPLACEMENT À CONFIRMER]` (pas encore affiché) |
-| `social` | Pages Facebook / TikTok / Instagram supposées `/foodix` |
+| `social` | TikTok `@foodix40` (confirmé) ; Facebook et Instagram supposés `/foodix` |
 | `variantNames` | Noms provisoires « Format à 1.000 F »… pour shawarma bœuf, donuts et 3x |
 | `analyticsToken` | Jeton Web Analytics du site `commandefoodix.bj` (mode « JS Snippet installation » ; compte aussi les visites sur `foodix.pages.dev`), voir § 8 |
 

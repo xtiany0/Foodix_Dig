@@ -37,11 +37,11 @@ export const config = {
     { display: '01 90 56 89 89', tel: '+2290190568989' },
   ],
 
-  /** À CONFIRMER : adresses exactes des pages (supposées /foodix). */
+  /** TikTok confirmé (@foodix40). À CONFIRMER : Facebook et Instagram (supposés /foodix). */
   social: {
     handle: '@foodix',
     facebook: 'https://www.facebook.com/foodix',
-    tiktok: 'https://www.tiktok.com/@foodix',
+    tiktok: 'https://www.tiktok.com/@foodix40',
     instagram: 'https://www.instagram.com/foodix',
   },
 
